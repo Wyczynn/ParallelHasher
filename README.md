@@ -35,7 +35,7 @@ ParallelHasher to narzędzie benchmarkowe, które demonstruje różnice w wydajn
 
 1. **Sklonuj repozytorium:**
    ```bash
-   git clone https://github.com/TwojeKonto/ParallelHasher.git
+   git clone https://github.com/Wyczynn/ParallelHasher.git
    cd ParallelHasher
    ```
 
